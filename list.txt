@@ -1,10 +1,9 @@
-chevda
-soda
-samosa
-crisps
-biscuits
-mabuyus
-acharis
-chewing gums
+soap
+brush
+barsoap
+bleach
+detol
+bucket
+powder soap
 
 
